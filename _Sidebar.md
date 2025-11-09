@@ -1,15 +1,15 @@
-1. [Установка](Установка)
-2. [Настройка](setting.md)
-3. [Возможности](features.md)
+1. [Установка](Install)
+2. [Настройка](Setting)
+3. [Возможности](Features)
    <!-- * Основное окно -->
-    * [Настройки - ByeDPI](features-set-byedpi.md)
-    * [Настройки - ProxiFyre](features-set-proxifyre.md)
-      * [Варианты добавления в список ProxiFyre](features-set-proxifyre.md#set-pf-adprog)
-      * [Работа без ProxiFyre (а-ля "Режим прокси")](features-set-proxifyre.md#set-pf-noproxyfire)
+    * [Настройки - ByeDPI](Settings ByeDPI)
+    * [Настройки - ProxiFyre](Settings ProxiFyre)
+      * [Варианты добавления в список ProxiFyre](Settings ProxiFyre#set-pf-adprog)
+      * [Работа без ProxiFyre (а-ля "Режим прокси")](Settings ProxiFyre#set-pf-noproxyfire)
     <!-- * Настройки - Автозапуск -->
-    * [Настройки - Подбор стратегий (Beta)](features-set-strattest.md)
+    * [Настройки - Подбор стратегий (Beta)](Strategy Testing)
     <!--   * Изменить домены -->
     <!--   * Изменить стратегии -->
 
-4. [Проблемы и решения](problems.md)
+4. [Проблемы и решения](Problems)
     <!--   * Работа на Windows 7 -->
