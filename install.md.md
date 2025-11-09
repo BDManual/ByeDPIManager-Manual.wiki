@@ -6,6 +6,8 @@
     <details><summary>Картиночка</summary>
 
     ![](images/bdm_download_01.png)
+<img width="664" height="358" alt="bdm_download_01" src="https://github.com/user-attachments/assets/f58eb4c3-cd68-46fe-b5f4-0169256e6a04" />
+
     </details></br>
 
 2. Найдите на своем компьютере скачанный файл.
